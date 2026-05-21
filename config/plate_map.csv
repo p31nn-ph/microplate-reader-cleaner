@@ -1,0 +1,54 @@
+# instrument_name=EnSight
+# format_type=ensight_absorbance_scan
+# How to use:
+# 1. One row = one well assignment.
+# 2. Required columns: well,sample,replicate,include_in_plot
+# 3. Sample names are shown in the plot exactly as written here.
+# 4. CSV column names are auto-sanitized from the sample names.
+# 5. include_in_plot controls plotting only. false still exports to cleaned_data.csv
+# 6. Sample order follows first appearance in this file.
+# 7. This default layout is prefilled for ../data/raw/New-calibration-curve-and-batch102,114,1NT.csv
+# 8. Wells E5:G5 are intentionally omitted from this example because the current workflow does not use 1NT.
+well,sample,replicate,include_in_plot
+A1,DI water 1,A,false
+B1,DI water 1,B,false
+C1,DI water 1,C,false
+A2,DI water 2,A,false
+B2,DI water 2,B,false
+C2,DI water 2,C,false
+A3,Cal 0.3949 mg/ml,A,true
+B3,Cal 0.3949 mg/ml,B,true
+C3,Cal 0.3949 mg/ml,C,true
+A4,Cal 0.5866 mg/ml,A,true
+B4,Cal 0.5866 mg/ml,B,true
+C4,Cal 0.5866 mg/ml,C,true
+A5,Cal 0.7746 mg/ml,A,true
+B5,Cal 0.7746 mg/ml,B,true
+C5,Cal 0.7746 mg/ml,C,true
+A6,Cal 0.9590 mg/ml,A,true
+B6,Cal 0.9590 mg/ml,B,true
+C6,Cal 0.9590 mg/ml,C,true
+A7,Cal 1.1400 mg/ml,A,true
+B7,Cal 1.1400 mg/ml,B,true
+C7,Cal 1.1400 mg/ml,C,true
+A8,Cal 1.3176 mg/ml,A,true
+B8,Cal 1.3176 mg/ml,B,true
+C8,Cal 1.3176 mg/ml,C,true
+A9,Cal 1.4919 mg/ml,A,true
+B9,Cal 1.4919 mg/ml,B,true
+C9,Cal 1.4919 mg/ml,C,true
+A10,Cal 1.6629 mg/ml,A,true
+B10,Cal 1.6629 mg/ml,B,true
+C10,Cal 1.6629 mg/ml,C,true
+E1,SN Batch 102,A,true
+F1,SN Batch 102,B,true
+G1,SN Batch 102,C,true
+E2,Washed Batch 102,A,true
+F2,Washed Batch 102,B,true
+G2,Washed Batch 102,C,true
+E3,SN Batch 114,A,true
+F3,SN Batch 114,B,true
+G3,SN Batch 114,C,true
+E4,Washed Batch 104,A,true
+F4,Washed Batch 104,B,true
+G4,Washed Batch 104,C,true
